@@ -10,11 +10,15 @@ fruits=["apple","orange","banana"]
 #fruits.append("greps")#apend means add new element to end of list
 #fruits.remove("apple")#remove elemets from list
 #fruits.insert(1,"mango")
-fruits.sort()
-   #methods
+#fruits.sort()
+#fruits.reverse()
+#fruits.clear()
+#print(fruits.index("apple"))
+#print(fruits.count("apple"))
+#*methods
      #print(dir(fruits))
      #print(len(fruits))
-     #print("apple" in fruits)in=true or flase
+     #print("apple" in fruits)||in=true or flase
 #for fruit in fruits:
 print(fruits)
 
